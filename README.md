@@ -93,6 +93,8 @@ A2A servers providing mapping, geocoding, navigation, and other location-based s
 
 ### 💼 <a name="business-tools"></a>Business Tools
 
+- [alexcarney460-hue/ledger-and-loom-agent-commerce](https://github.com/alexcarney460-hue/ledger-and-loom-agent-commerce) ☁️ - Agent-first commerce superstore (38 live SKUs + 70-SKU 3-store portfolio across US/CA dropship kits, offline desktop software, and 2027 Financial OS) exposing Google A2A Agent Cards (`/.well-known/agent.json` & `/.well-known/agent-card.json`), a zero-auth Streamable-HTTP MCP server (`/api/mcp/`), and Coinbase x402 Base mainnet USDC settlement (`/api/x402/`). Live: https://ledger-and-loom.vercel.app/
+
 A2A servers for business operations, expense management, and other enterprise functions.
 
 *See [google/google_adk](#official-samples) for an example expense reimbursement tool.*
